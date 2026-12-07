@@ -3,5 +3,19 @@
   "enabled": true,
   "title": "公告",
   "body": "本工具完全免费，若你在闲鱼等平台上购买到，均为盗卖",
-  "image": "https://raw.githubusercontent.com/Fol-low/mmf-tool/main/announce-image.jpg"
+  "image": "https://raw.githubusercontent.com/Fol-low/mmf-tool/main/announce-image.jpg",
+  "i18n": {
+    "zh-TW": {
+      "title": "公告",
+      "body": "本工具完全免費，若你在閒魚等平台上購買到，均為盜賣"
+    },
+    "en": {
+      "title": "Notice",
+      "body": "This tool is completely free. If you bought it on Xianyu (闲鱼) or a similar resale platform, it is a resold copy — please beware of scams."
+    },
+    "ja": {
+      "title": "お知らせ",
+      "body": "このツールは完全無料です。闲鱼（シエンユー）などの転売サイトで購入された場合、それは転売品です。ご注意ください。"
+    }
+  }
 }
