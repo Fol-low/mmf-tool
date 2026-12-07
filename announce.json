@@ -1,11 +1,7 @@
 {
-  "id": "test-20261206",
+  "id": "free-notice-20261207",
   "enabled": true,
-  "title": "公告测试",
-  "body": "这是一条启动公告测试。\n如果你看到这个弹窗，说明公告功能已正常工作。",
-  "image": "https://raw.githubusercontent.com/Fol-low/mmf-tool/main/announce-image.jpg",
-  "button": {
-    "label": "去下载",
-    "url": "https://dlj.8uri.cn/dlj/7bf71ba91796517853"
-  }
+  "title": "公告",
+  "body": "本工具完全免费，若你在闲鱼等平台上购买到，均为盗卖",
+  "image": "https://raw.githubusercontent.com/Fol-low/mmf-tool/main/announce-image.jpg"
 }
