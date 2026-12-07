@@ -1,6 +1,6 @@
 {
   "id": "free-notice-20261207",
-  "enabled": true,
+  "enabled": false,
   "title": "公告",
   "body": "本工具完全免费，若你在闲鱼等平台上购买到，均为盗卖",
   "image": "https://raw.githubusercontent.com/Fol-low/mmf-tool/main/announce-image.jpg",
